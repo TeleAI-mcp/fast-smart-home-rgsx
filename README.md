@@ -1,2 +1,3 @@
-# fast-smart-home-rgsx
-Automated issue comment bot repository
+# Fast Smart Home Rgsx
+
+Automated issue comment bot repository.
